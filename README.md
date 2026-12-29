@@ -9,7 +9,7 @@ A real-time, GPU-accelerated 3D Eulerian Computational Fluid Dynamics (CFD) wind
 
 ---
 
-## ✨ Features
+##  Features
 
 * **3D Eulerian Fluid Solver:** BFECC advection, Smagorinsky LES turbulence, vorticity confinement, and Red-Black SOR pressure projection.
 * **Custom STL Import & Auto-Decimation:** Automatically loads `.stl` files from the project folder, normalizes scale, and compresses high-poly CAD meshes down to the solver limit via quadric decimation (with voxel fallback).
@@ -21,7 +21,7 @@ A real-time, GPU-accelerated 3D Eulerian Computational Fluid Dynamics (CFD) wind
 
 ---
 
-## 💻 Requirements
+##  Requirements
 
 * **Python:** `3.10`, `3.11`, or `3.12` (*Python 3.11 is recommended; Taichi does not provide pre-built wheels for Python 3.13+*)
 * **GPU:** Vulkan 1.2+ capable GPU (NVIDIA, AMD, Intel) or Apple Silicon (M1/M2/M3/M4)
@@ -29,7 +29,7 @@ A real-time, GPU-accelerated 3D Eulerian Computational Fluid Dynamics (CFD) wind
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### 1. Clone the Repository
 
@@ -98,7 +98,7 @@ pip install taichi trimesh numpy fast-simplification scipy
 
 ---
 
-## ▶️ Usage
+##  Usage
 
 1. Place your `.stl` CAD models (e.g., `thinblades.stl`) in the same directory as the script. *(If no custom `.stl` is found, a fallback `sample_f1_wing.stl` is generated automatically.)*
 2. With your virtual environment activated, run:
@@ -108,7 +108,7 @@ pip install taichi trimesh numpy fast-simplification scipy
 
 ---
 
-## 🎮 Controls
+##  Controls
 
 | Input | Action |
 | :--- | :--- |
@@ -125,7 +125,7 @@ pip install taichi trimesh numpy fast-simplification scipy
 
 ---
 
-## ⚙️ Performance Tuning
+##  Performance Tuning
 
 Adjust the constants near the top of `DynamicCFDverF.py` to match your GPU:
 
@@ -139,7 +139,7 @@ Adjust the constants near the top of `DynamicCFDverF.py` to match your GPU:
 
 --
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 | Issue | Solution |
 | :--- | :--- |
