@@ -43,7 +43,7 @@ cd <your-repo-name>
 ### 2. Platform Setup
 
 <details>
-<summary><b>🪟 Windows 10 / 11</b></summary>
+<summary><b> Windows 10 / 11</b></summary>
 
 1. Update your GPU drivers (**NVIDIA App**, **AMD Software: Adrenalin Edition**, or **Intel Graphics Command Center**).
 2. Verify Vulkan is active:
@@ -65,7 +65,7 @@ cd <your-repo-name>
 </details>
 
 <details>
-<summary><b>🐧 Ubuntu (Linux)</b></summary>
+<summary><b> Ubuntu (Linux)</b></summary>
 
 1. Install Vulkan and X11 windowing dependencies:
    ```bash
@@ -86,7 +86,7 @@ cd <your-repo-name>
 </details>
 
 <details>
-<summary><b>🍎 macOS (Apple Silicon / Intel)</b></summary>
+<summary><b> macOS (Apple Silicon / Intel)</b></summary>
 
 ```bash
 python3.11 -m venv .venv
@@ -143,6 +143,7 @@ Adjust the constants near the top of `DynamicCFDverF.py` to match your GPU:
 
 | Issue | Solution |
 | :--- | :--- |
+|There will be some bugs which the simulation stop showing the particle entirely |
 | `'pip' is not recognized` (Windows) | Use `py -3.11 -m pip install ...` or activate `.venv`. |
 | `No matching distribution found for taichi` | You are likely on Python 3.13+. Use Python **3.10, 3.11, or 3.12**. |
 | `Vulkan must be available for GGUI` (Ubuntu) | Install `libvulkan1`, `mesa-vulkan-drivers`, and `vulkan-tools` (or proprietary NVIDIA drivers). |
